@@ -1,0 +1,22 @@
+[2026-05-15T16:03:43.032Z] BLOCKED | Name: The Devil Wears Prada | ID: tt0458352 | Score: 0.40 | Reason: low_level_explicit
+[2026-05-15T16:03:43.051Z] BLOCKED | Name: Wuthering Heights | ID: tt32897959 | Score: 1.00 | Reason: explicit_content
+[2026-05-15T16:03:43.306Z] BLOCKED | Name: The Housemaid | ID: tt27543632 | Score: 0.40 | Reason: low_level_explicit
+[2026-05-15T16:03:44.119Z] BLOCKED | Name: Hamnet | ID: tt14905854 | Score: 0.40 | Reason: low_level_explicit
+[2026-05-15T16:03:53.643Z] BLOCKED | Name: Superman | ID: tt5950044 | Score: 1.00 | Reason: explicit_content
+[2026-05-15T16:03:53.660Z] BLOCKED | Name: The Hunt | ID: tt8244784 | Score: 1.00 | Reason: explicit_content
+[2026-05-15T16:03:54.094Z] BLOCKED | Name: Pulp Fiction | ID: tt0110912 | Score: 1.00 | Reason: explicit_content
+[2026-05-15T16:03:54.321Z] BLOCKED | Name: Gladiator | ID: tt0172495 | Score: 0.40 | Reason: low_level_explicit
+[2026-05-15T16:03:54.343Z] BLOCKED | Name: Titanic | ID: tt0120338 | Score: 0.30 | Reason: mild_suggestive
+[2026-05-15T16:21:13.611Z] BLOCKED | Name: Sentimental Value | ID: tt27714581 | Score: 0.40 | Reason: low_level_explicit
+[2026-05-15T16:21:13.971Z] BLOCKED | Name: The Life of Chuck | ID: tt12908150 | Score: 0.30 | Reason: mild_suggestive
+[2026-05-15T16:21:14.052Z] BLOCKED | Name: Mission: Impossible - The Final Reckoning | ID: tt9603208 | Score: 1.00 | Reason: explicit_content
+[2026-05-15T16:21:14.266Z] BLOCKED | Name: Ballerina | ID: tt7181546 | Score: 0.40 | Reason: low_level_explicit
+[2026-05-15T16:21:14.628Z] BLOCKED | Name: Reminders of Him | ID: tt33714084 | Score: 1.00 | Reason: explicit_content
+[2026-05-15T16:21:14.769Z] BLOCKED | Name: There's Something About Mary | ID: tt0129387 | Score: 0.30 | Reason: mild_suggestive
+[2026-05-15T16:21:14.809Z] BLOCKED | Name: The Gorge | ID: tt13654226 | Score: 1.00 | Reason: explicit_content
+[2026-05-16T13:27:20.616Z] BLOCKED | Name: Hereditary | ID: tt7784604 | Score: 1.00 | Reason: explicit_content
+[2026-05-16T13:27:20.866Z] BLOCKED | Name: Die My Love | ID: tt9362736 | Score: 1.00 | Reason: explicit_content
+[2026-05-16T13:27:20.978Z] BLOCKED | Name: Hercules | ID: tt1267297 | Score: 1.00 | Reason: explicit_content
+[2026-05-16T13:27:20.997Z] BLOCKED | Name: Practical Magic | ID: tt0120791 | Score: 0.40 | Reason: low_level_explicit
+[2026-05-16T13:27:21.040Z] BLOCKED | Name: The Proposal | ID: tt1041829 | Score: 1.00 | Reason: explicit_content
+[2026-05-16T13:27:21.195Z] BLOCKED | Name: The Dreamers | ID: tt0309987 | Score: 1.00 | Reason: explicit_content

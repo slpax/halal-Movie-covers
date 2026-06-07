@@ -1,0 +1,30 @@
+{
+  "name": "halal-covers-addon",
+  "version": "1.1.0",
+  "description": "Stremio addon that automatically blurs inappropriate movie posters to protect children from explicit or suggestive content",
+  "main": "addon.js",
+  "scripts": {
+    "start": "node addon.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "content-filter",
+    "child-safety",
+    "nsfw"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-node": "^4.22.0",
+    "axios": "^1.16.0",
+    "express": "^5.2.1",
+    "nsfwjs": "^4.3.0",
+    "playwright": "^1.60.0",
+    "sharp": "^0.34.5",
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
